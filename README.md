@@ -28,7 +28,7 @@ style.css    # desain tampilan
    - **Bandingkan** – menjalankan keduanya (merah = urut, merah tua = greedy) dan menunjukkan selisih jarak
 4. **Ulang** untuk mereset peta
 
-## Penjelasan Kode (`app.js`)
+## Penjelasan Kode (app.js)
 
 - **haversine(a, b)** – jarak garis lurus dua koordinat (km). Cadangan bila OSRM tidak bisa diakses.
 - **distanceMatrix()** – satu panggilan OSRM *table* → matriks jarak jalan dist[i][j].
