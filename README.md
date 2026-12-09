@@ -3,7 +3,7 @@
 
 
 
-# Proyek 2 — Aplikasi Navigasi Multi Lokasi
+# Proyek 2 — Aplikasi Navigasi Multi Tujuan
 
 Aplikasi navigasi multi tujuan: pengguna dapat memilih satu **titik jemput** dan beberapa **titik antar** di peta, lalu aplikasi menampilkan rute, urutan kunjungan, jarak tiap ruas, dan jarak total.
 
