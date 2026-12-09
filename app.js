@@ -60,6 +60,7 @@ function orderGreedy(dist) {
   return order;
 }
 
+
 async function buildRoute(order) {
   const seq = [0, ...order].map(i => points[i]);
   try {
@@ -104,6 +105,7 @@ function resultTable(title, order, res) {
     <table><tr><th>#</th><th>Ruas</th><th>Jarak</th></tr>${rows}
     <tr class="total"><td></td><td>Total</td><td>${res.total.toFixed(2)} km</td></tr></table>`;
 }
+
 
 async function run(mode) {
   clearRoutes();
