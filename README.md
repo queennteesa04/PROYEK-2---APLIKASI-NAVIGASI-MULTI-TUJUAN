@@ -23,8 +23,8 @@ style.css    # desain tampilan
 1. Klik peta untuk mengatur **titik jemput** (biru, label J)
 2. Klik peta lagi untuk mengatur **titik antar** (kuning, label 1, 2, 3 dst sesuai urutan)
 3. Pilih:
-   - **Sesuai Urutan** – tujuan dikunjungi sesuai urutan klik
-   - **Otomatis (Greedy)** – urutan klik diabaikan; selalu ke tujuan terdekat dari titik jemput dahulu
+   - **Sesuai Urutan** – tujuan dikunjungi sesuai urutan titik
+   - **Otomatis (Greedy)** – urutan titik diabaikan; selalu ke tujuan terdekat dari titik jemput, lalu mengulanginya dari titik tersebut sampai semua tujuan dikunjungi
    - **Bandingkan** – menjalankan keduanya (merah = urut, merah tua = greedy) dan menunjukkan selisih jarak
 4. **Ulang** untuk mereset peta
 
