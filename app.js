@@ -1,23 +1,19 @@
-// ---------- Peta ----------
-const map = L.map('map').setView([-7.2819, 112.7948], 14); // ITS Surabaya
-// Tile peta terang dari Esri (gratis, tanpa API key) + layer label jalan/nama tempat.
-// Data peta bersumber dari OpenStreetMap dan kontributor lain.
+const map = L.map('map').setView([-7.2819, 112.7948], 14);  
 const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
 const tileOpt = { maxNativeZoom: 16, maxZoom: 19,
   attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, OpenStreetMap contributors' };
 L.tileLayer(esri + 'World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', tileOpt).addTo(map);
 L.tileLayer(esri + 'World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', tileOpt).addTo(map);
 
-// ---------- State ----------
-let points = [];            // points[0] = titik jemput, sisanya titik antar (urutan klik)
+
+let points = [];           
 let markers = [];
 let routeLayers = [];
 
 const $ = id => document.getElementById(id);
 const COLORS = { order: '#e30a0a', greedy: '#990b06' };
 
-// ---------- Jarak ----------
-// Haversine: jarak garis lurus dua koordinat (km). Dipakai sebagai cadangan.
+
 function haversine(a, b) {
   const R = 6371, rad = d => d * Math.PI / 180;
   const dLat = rad(b.lat - a.lat), dLng = rad(b.lng - a.lng);
@@ -28,7 +24,7 @@ function haversine(a, b) {
 
 const coordStr = pts => pts.map(p => p.lng + ',' + p.lat).join(';');
 
-// Matriks jarak jalan (km) dari OSRM; jika gagal pakai haversine.
+
 async function distanceMatrix() {
   try {
     const r = await fetch('https://router.project-osrm.org/table/v1/driving/' +
@@ -41,13 +37,13 @@ async function distanceMatrix() {
   }
 }
 
-// ---------- Algoritma urutan ----------
-// Cara 1: sesuai urutan klik -> [1, 2, 3, ...]
+
+
 function orderSequential() {
   return points.slice(1).map((_, i) => i + 1);
 }
 
-// Cara 2: Greedy nearest neighbour. O(n^2)
+
 function orderGreedy(dist) {
   const remaining = new Set(points.slice(1).map((_, i) => i + 1));
   const order = [];
@@ -64,8 +60,6 @@ function orderGreedy(dist) {
   return order;
 }
 
-// ---------- Ambil rute untuk urutan tertentu ----------
-// Mengembalikan { legs:[km...], total, line:[[lat,lng]...] }
 async function buildRoute(order) {
   const seq = [0, ...order].map(i => points[i]);
   try {
@@ -86,7 +80,7 @@ async function buildRoute(order) {
   }
 }
 
-// ---------- Tampilan ----------
+
 function clearRoutes() {
   routeLayers.forEach(l => map.removeLayer(l));
   routeLayers = [];
@@ -156,7 +150,7 @@ function updateStatus() {
   setBusy(false);
 }
 
-// ---------- Interaksi ----------
+
 map.on('click', e => {
   const isStart = points.length === 0;
   const label = isStart ? 'J' : points.length;
