@@ -8,9 +8,9 @@ Aplikasi navigasi multi tujuan: pengguna dapat memilih satu **titik jemput** dan
 
 ```
 README.md
-index.html   # kerangka halaman (peta + panel)
-style.css    # tampilan
 app.js       # logika: peta, algoritma urutan, routing, tampilan hasil
+index.html   # kerangka halaman (peta + panel)
+style.css    # desain tampilan
 ```
 
 ## Cara Pakai
