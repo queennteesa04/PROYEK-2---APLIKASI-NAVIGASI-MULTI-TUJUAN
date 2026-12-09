@@ -43,4 +43,4 @@ style.css    # desain tampilan
 - Greedy **tidak menjamin rute terpendek** (masalah *Traveling Salesman*, NP-hard): pilihan terdekat di awal bisa memaksa lompatan jauh di akhir. Tombol **Bandingkan** memperlihatkan kasus ini.
 
 ## Stack
-HTML, CSS, JavaScript, [Leaflet](https://leafletjs.com/), tile Esri Light Gray (data © OpenStreetMap dan kontributor), [OSRM](https://project-osrm.org/) public API (jarak jalan; cadangan Haversine).
+HTML, CSS, JavaScript, [Leaflet](https://leafletjs.com/), OpenStreetMap, [OSRM](https://project-osrm.org/) public API (jarak jalan; cadangan Haversine).
