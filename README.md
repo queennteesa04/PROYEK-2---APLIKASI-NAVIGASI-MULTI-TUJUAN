@@ -5,7 +5,7 @@
 
 # Proyek 2 — Aplikasi Navigasi Multi Tujuan
 
-Aplikasi navigasi multi tujuan: pengguna dapat memilih satu **titik jemput** dan beberapa **titik antar** di peta, lalu aplikasi menampilkan rute, urutan kunjungan, jarak tiap ruas, dan jarak total.
+Aplikasi navigasi multi tujuan: pengguna dapat memilih satu **titik jemput** dan beberapa **titik antar** di peta, lalu aplikasi menampilkan rute, urutan kunjungan, jarak tiap ruas, dan jarak total
 
 ![Simulasi](demo.gif)
 
@@ -20,13 +20,13 @@ style.css    # desain tampilan
 
 ## Cara Pakai
 
-1. Klik peta → **titik jemput** (biru, label `J`).
-2. Klik peta lagi → **titik antar** (kuning, label `1, 2, 3, …` sesuai urutan).
+1. Klik peta untuk mengatur **titik jemput** (biru, label J)
+2. Klik peta lagi untuk mengatur **titik antar** (kuning, label 1, 2, 3 dst sesuai urutan)
 3. Pilih:
-   - **Sesuai Urutan** – tujuan dikunjungi sesuai urutan klik.
-   - **Otomatis (Greedy)** – urutan klik diabaikan; selalu ke tujuan terdekat dari posisi saat ini.
-   - **Bandingkan** – menjalankan keduanya (merah = urutan, merah tua = greedy) dan menunjukkan selisih jarak.
-4. **Ulang** untuk mengosongkan peta.
+   - **Sesuai Urutan** – tujuan dikunjungi sesuai urutan klik
+   - **Otomatis (Greedy)** – urutan klik diabaikan; selalu ke tujuan terdekat dari titik jemput dahulu
+   - **Bandingkan** – menjalankan keduanya (merah = urut, merah tua = greedy) dan menunjukkan selisih jarak
+4. **Ulang** untuk mereset peta
 
 ## Penjelasan Kode (`app.js`)
 
