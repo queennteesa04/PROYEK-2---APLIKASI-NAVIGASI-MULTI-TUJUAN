@@ -30,12 +30,12 @@ style.css    # desain tampilan
 
 ## Penjelasan Kode (`app.js`)
 
-- **`haversine(a, b)`** – jarak garis lurus dua koordinat (km). Cadangan bila OSRM tidak bisa diakses.
-- **`distanceMatrix()`** – satu panggilan OSRM *table* → matriks jarak jalan `dist[i][j]`.
-- **`orderSequential()`** – urutan = urutan klik `[1, 2, ..., n]`.
-- **`orderGreedy(dist)`** – *nearest neighbour*: mulai dari titik jemput; dari posisi saat ini pilih tujuan belum dikunjungi dengan jarak terkecil; pindah ke sana; ulangi sampai habis.
-- **`buildRoute(order)`** – minta OSRM *route* untuk urutan itu → jarak tiap ruas, total, dan garis rute.
-- **`run(mode)` / `compare()`** – menggabungkan semuanya lalu menggambar garis di peta dan tabel hasil.
+- **haversine(a, b)** – jarak garis lurus dua koordinat (km). Cadangan bila OSRM tidak bisa diakses.
+- **distanceMatrix()** – satu panggilan OSRM *table* → matriks jarak jalan dist[i][j].
+- **orderSequential()** – urutan = urutan klik [1, 2, ..., n].
+- **orderGreedy(dist)** – *nearest neighbour*: mulai dari titik jemput; dari posisi saat ini pilih tujuan belum dikunjungi dengan jarak terkecil; pindah ke sana; ulangi sampai habis.
+- **buildRoute(order)** – minta OSRM *route* untuk urutan itu → jarak tiap ruas, total, dan garis rute.
+- **run(mode) / compare()** – menggabungkan semuanya lalu menggambar garis di peta dan tabel hasil.
 - 
 ## Penjelasan Algoritma
 
